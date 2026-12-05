@@ -17,13 +17,13 @@ Checked on 2026-12-05.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | | |
-| 2. The terminal | | |
-| 3. Reading TypeScript | | |
-| 4. HTTP, JSON and APIs | | |
-| 5. SQL basics | | |
-| 6. Keeping secrets safe | | |
-| 7. Working with Claude in a Claude project | | |
+| 1. Git and GitHub | ✅ Yes | Nothing — passed the test |
+| 2. The terminal | ✅ Yes | Nothing — passed the test |
+| 3. Reading TypeScript | ✅ Yes | Nothing — passed the test |
+| 4. HTTP, JSON and APIs | ✅ Yes | Nothing — passed the test |
+| 5. SQL basics | ✅ Yes | Nothing — passed the test |
+| 6. Keeping secrets safe | ✅ Yes | Nothing — passed the test |
+| 7. Working with Claude in a Claude project | ✅ Yes | Nothing — passed the test |
 
 ## Reflection
 
