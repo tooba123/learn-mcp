@@ -1,0 +1,9 @@
+{
+  // Worker name: deploys beside the earlier steps, so each step stays live while it is graded.
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  // Today's date in UTC. A local date ahead of UTC is rejected.
+  "compatibility_date": "2026-12-05"
+  // No compatibility_flags: Node.js compatibility is on by default from 2026-08-04.
+  // No bindings: the handler is stateless and keeps nothing between requests.
+}
