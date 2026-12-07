@@ -1,0 +1,17 @@
+{
+  // Worker name: deploys beside the earlier steps, so each step stays live while it is graded.
+  "name": "learn-mcp-step-02",
+  "main": "src/index.ts",
+  // Today's date in UTC. A local date ahead of UTC is rejected.
+  "compatibility_date": "2026-12-06",
+  // No compatibility_flags: Node.js compatibility is on by default from 2026-08-04.
+  // Notes live in Workers KV, not the Worker's memory, so every copy of the Worker
+  // reads and writes the same data. Run the command below, then paste the id here.
+  //   npx wrangler kv namespace create learn-mcp-step-02-notes
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "04c99c2fdb884747820f13f3434208ae"
+    }
+  ]
+}
